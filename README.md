@@ -1,4 +1,4 @@
-# Hi, I'm Carioca 👋
+# Hi, I'm Carioca 🇧🇷
 
 **Vibe coder.** I build apps by talking to AI (Claude Code) instead of writing the code by hand. I decide what to build and how it should work; the AI writes the code; I test it, steer it, and keep what works.
 
